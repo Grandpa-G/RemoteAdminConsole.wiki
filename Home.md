@@ -22,9 +22,8 @@ Change the "false" to "true" and restart the server.
 To start the remote Admin tool, click on the windows program RemoteAdminConsole.exe.
 
 ####**Links**#
-[Download](https://www.dropbox.com/s/sqwjwtd7w6h6n0z/TShockAdmin.zip?dl=0) | 
-[Source](https://github.com/Grandpa-G/TShockRemoteAdmin.git) | 
-[Wiki Documentation](https://github.com/Grandpa-G/TShockRemoteAdmin/wiki/Remote-Admin-Overview)
+[Source](https://github.com/Grandpa-G/RemoteAdminConsole) | 
+[Wiki Documentation](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Remote-Admin-Console-Overview)
 
 
 ####**Future**#
