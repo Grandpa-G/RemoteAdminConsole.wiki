@@ -18,12 +18,6 @@ The tabs are:
 
 [Inventory Tab](https://github.com/Grandpa-G/TShockRemoteAdmin/wiki/Inventory-Tab) Shows all the inventory for the Server Side Character. Allows the ability to edit the inventory.
 
-[Equipment Tab](https://github.com/Grandpa-G/TShockRemoteAdmin/wiki/Equipment-Tab) Shows all the equipment for the Server Side Character. Allows the ability to edit the equipment.
-
-[Config.json Tab](https://github.com/Grandpa-G/TShockRemoteAdmin/wiki/Config.json-Tab) Shows the contents of the config.json server file. Allows editing of the file and saving. 
-
-[SSCConfig.json Tab](https://github.com/Grandpa-G/TShockRemoteAdmin/wiki/SSCConfig.json-Tab) Shows the contents of the SSCconfig.json server file. Allows editing of the file and saving. 
-
 [Log Tab](https://github.com/Grandpa-G/TShockRemoteAdmin/wiki/Log-Tab) Displays the last few lines of the server log file.
 
 [Settings Tab](https://github.com/Grandpa-G/TShockRemoteAdmin/wiki/Settings-Tab) Allows the administrator to define the user credentials and server to be connected to in future sessions.
