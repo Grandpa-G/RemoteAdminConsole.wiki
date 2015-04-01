@@ -13,4 +13,4 @@ To be able to see server information, the administrator using this tool must fir
 ![Server Tab](https://github.com/Grandpa-G/RemoteAdminConsole/blob/master/RemoteAdminConsole/Wiki/Server-Tab.png)
 A check is made to see if a new version of the Remote Admin tool is available. If a newer version is available, a message will appear in the top right corner indicating a new update is waiting for you.
 
-[Back to Main Summary](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Remote-Admin-Overview)
+[Back to Main Summary](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Remote-Admin-Console-Overview)
