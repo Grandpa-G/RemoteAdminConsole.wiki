@@ -1,4 +1,4 @@
-![Banned Tab](https://github.com/Grandpa-G/TShockRemoteAdmin/blob/master/Wiki/Banned-Tab.png)
+![Banned Tab](https://github.com/Grandpa-G/RemoteAdminConsole/blob/master/RemoteAdminConsole/Wiki/Banned-Tab.png)
 
 The Banned tab shows all the currently banned players. If the player was banned with an expiration time, the date will also be shown. A player may be unbanned by selecting the player and then clicking on the Unban button.
 
