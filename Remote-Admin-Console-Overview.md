@@ -10,13 +10,13 @@ The tabs are:
 
 [Player Tab](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Player-Tab) Shows the information about a online player such as inventory and colors. Not editable.
 
-[Banned Tab](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Banned-Tab) Lists all the banned players and information about the ban. Also provides direct link to player inventory.
-
-[Groups Tab](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Groups-Tab) Lists all the groups established on the server. Also lists the permissions for each group.
+[Ban Tab](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Banned-Tab) Lists all the banned players and information about the ban. Also provides direct link to player inventory.
 
 [Users Tab](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Users-Tab) Lists all the users defined in the TShock database for servers utilizing Server Side Characters. Provides direct links to account holder inventory and colors. Provides ability to edit inventory items.
 
 [Inventory Tab](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Inventory-Tab) Shows all the inventory for the Server Side Character. Allows the ability to edit the inventory.
+
+[Groups Tab](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Groups-Tab) Lists all the groups established on the server. Also lists the permissions for each group.
 
 [Log Tab](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Log-Tab) Displays the last few lines of the server log file.
 
