@@ -1,6 +1,6 @@
 ![Player Tab](https://github.com/Grandpa-G/RemoteAdminConsole/blob/master/RemoteAdminConsole/Wiki/Player-Tab.png)
 
-The Player window shows the information about the player including inventory and colors. This information may not be modified. The source of the information will depend on the Server Side Character settings in the server.
+The Player window shows the information about the player including inventory and colors. This information may not be modified. The source of the information will depend on the Server Side Character settings in the server. Only active players may have their inventory displayed in this tab. If no player has been selected from the Server tab, then this tab will be disabled.
 
 The information at the top is taken from both the current player (index =) and the Server Side Character database (Userid = and UserAccountName =).
 
