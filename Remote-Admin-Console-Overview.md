@@ -4,7 +4,7 @@ The Remote Admin is a tool that helps manage TShock (Terraria) servers. The tool
 
 The tabs are:
 
-[Server Tab](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Server-Summary) Information about the current server.
+[Server Tab](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Server-Tab) Information about the current server.
 
 [Console Tab](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Console-Tab) Allows administrator to execute console commands and a few other server management functions.
 
