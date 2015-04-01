@@ -25,3 +25,5 @@ The tabs are:
 [About Tab](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/About-Tab) Details information about the version of software currently being used. Also details information about the development and copyright of the Remote Admin tool.
 
 Clicking on a tab will display the associated information. Many of the tabbed sections have a refresh button in the top left corner and must be clicked to populate the default data for that tab.
+
+The Player tab and Inventory tab are disabled until a user is selected on either the server or users tab, respectfully.
