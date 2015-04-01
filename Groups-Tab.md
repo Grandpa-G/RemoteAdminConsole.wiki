@@ -1,4 +1,4 @@
-![Groups Tab](https://github.com/Grandpa-G/TShockRemoteAdmin/blob/master/Wiki/Groups-Tab.png)
+![Groups Tab](https://github.com/Grandpa-G/RemoteAdminConsole/blob/master/RemoteAdminConsole/Wiki/Groups-Tab.png)
 
 The Groups tab will list all the TShock server groups currently defined. Clicking on any group will show the list of permissions associated with the group.
 
