@@ -4,4 +4,4 @@ The Console tab allows the administrator to perform functions similar to the con
 
 Several other server functions are also provided to make server management easier.
 
-[Back to Main Summary](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Remote-Admin-Overview)
+[Back to Main Summary](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Remote-Admin-Console-Overview)
