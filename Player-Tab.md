@@ -6,4 +6,6 @@ The information at the top is taken from both the current player (index =) and t
 
 A player may be either banned or kicked by select the player from the list. The player's name should appear above the Ban/Kick buttons. A reason must be given for either action.
 
+Currently, when the cursor hovers over an item, the name will be given without the prefix. A future release may add the prefix.
+
 [Back to Main Summary](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Remote-Admin-Console-Overview)
