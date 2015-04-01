@@ -23,3 +23,5 @@ The tabs are:
 [Settings Tab](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Settings-Tab) Allows the administrator to define the user credentials and server to be connected to in future sessions.
 
 [About Tab](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/About-Tab) Details information about the version of software currently being used. Also details information about the development and copyright of the Remote Admin tool.
+
+Clicking on a tab will display the associated information. Many of the tabbed sections have a refresh button in the top left corner and must be clicked to populate the default data for that tab.
