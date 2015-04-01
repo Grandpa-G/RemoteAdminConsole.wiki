@@ -1,4 +1,4 @@
-![Player Tab](https://github.com/Grandpa-G/TShockRemoteAdmin/blob/master/Wiki/Player-Tab.png)
+![Player Tab](https://github.com/Grandpa-G/RemoteAdminConsole/blob/master/RemoteAdminConsole/Wiki/Player-Tab.png)
 
 The Player window shows the information about the player including inventory and colors. This information may not be modified. The source of the information will depend on the Server Side Character settings in the server.
 
