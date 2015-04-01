@@ -15,4 +15,4 @@ The permissions required to use all the features of the tool are:
 * tshock.rest.maintenance	
 * tshock.rest.useapi	
 
-[Back to Main Summary](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Remote-Admin-Overview)
+[Back to Main Summary](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Remote-Admin-Console-Overview)
