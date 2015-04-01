@@ -8,7 +8,7 @@ The Server tab may be refreshed by clicking on the Refresh icon in the top left 
 
 The player list may be sorted by clicking on the column of the table desired.
 
-To be able to see server information, the administrator using this tool must first log in with a valid server id that has the necessary permissions. The credentials are maintained in the [Settings Tab](https://github.com/Grandpa-G/RemoteAdminConsole/blob/master/RemoteAdminConsole/Wiki/Settings-Tab) window.
+To be able to see server information, the administrator using this tool must first log in with a valid server id that has the necessary permissions. The credentials are maintained in the [Settings Tab](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Settings-Tab) window.
 
 ![Server Tab](https://github.com/Grandpa-G/RemoteAdminConsole/blob/master/RemoteAdminConsole/Wiki/Server-Tab.png)
 A check is made to see if a new version of the Remote Admin tool is available. If a newer version is available, a message will appear in the top right corner indicating a new update is waiting for you.
