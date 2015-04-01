@@ -2,4 +2,4 @@
 
 The About page shows the current versions of the TShock server, the Remote Admin tool and the RestAPI dll that is required for the tool to work correctly. Also, the current TShock database type (SQLite or MySQL) in use is shown.
 
-[Back to Main Summary](https://github.com/Grandpa-G/TShockRemoteAdmin/wiki/Remote-Admin-Overview)
+[Back to Main Summary](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Remote-Admin-Console-Overview)
