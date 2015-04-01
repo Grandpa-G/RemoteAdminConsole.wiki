@@ -1,4 +1,4 @@
-![Inventory Tab](https://github.com/Grandpa-G/TShockRemoteAdmin/blob/master/Wiki/Inventory-Tab.png)
+![Inventory Tab](https://github.com/Grandpa-G/RemoteAdminConsole/blob/master/RemoteAdminConsole/Wiki/Inventory-Tab.png)
 
 The Inventory tab may be used as an item editor for the user's inventory.
 
