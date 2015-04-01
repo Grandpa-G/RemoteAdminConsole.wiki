@@ -10,4 +10,4 @@ The inventory may be save via the Save Inventory button.
 
 The item list may be searched using a fuzzy selection. Typing letters will look for the items starting with the same letter. Using the % (wildcard) character will match any number of characters before (or after) the input character.
 
-[Back to Main Summary](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Remote-Admin-Overview)
+[Back to Main Summary](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Remote-Admin-Console-Overview)
