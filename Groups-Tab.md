@@ -6,4 +6,4 @@ Any list may be sorted by clicking on the column of the table desired.
 
 The Groups tab may be refreshed by clicking on the Refresh icon in the top left corner.
 
-[Back to Main Summary](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Remote-Admin-Overview)
+[Back to Main Summary](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Remote-Admin-Console-Overview)
