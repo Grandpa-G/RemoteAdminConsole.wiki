@@ -18,6 +18,10 @@ The tabs are:
 
 [Groups Tab](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Groups-Tab) Lists all the groups established on the server. Also lists the permissions for each group.
 
+[Config.json Tab](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Config.json-Tab) Displays the last few lines of the server log file.
+
+[SSCConfig.json Tab](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/SSCConfig.json-Tab) Displays the last few lines of the server log file.
+
 [Log Tab](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Log-Tab) Displays the last few lines of the server log file.
 
 [Settings Tab](https://github.com/Grandpa-G/RemoteAdminConsole/wiki/Settings-Tab) Allows the administrator to define the user credentials and server to be connected to in future sessions.
