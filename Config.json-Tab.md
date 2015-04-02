@@ -1,4 +1,4 @@
-![Config.json Tab](https://github.com/Grandpa-G/RemoteAdminConsole/blob/master/RemoteAdminConsole/Wiki/Log-Tab.png)
+![Config.json Tab](https://github.com/Grandpa-G/RemoteAdminConsole/blob/master/RemoteAdminConsole/Wiki/Config.json-Tab.png)
 
 The Config.json tab will show the values currently in the config.json file that is used to set the parameters for the TShock server. Also, the definition of the parameter and default values are shown.
 
