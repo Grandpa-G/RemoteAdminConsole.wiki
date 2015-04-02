@@ -1,4 +1,4 @@
-![SSCConfig.json Tab](https://github.com/Grandpa-G/RemoteAdminConsole/blob/master/RemoteAdminConsole/Wiki/Log-Tab.png)
+![SSCConfig.json Tab](https://github.com/Grandpa-G/RemoteAdminConsole/blob/master/RemoteAdminConsole/Wiki/SSCConfig.json-Tab.png)
 
 The SSCConfig.json tab will show the values currently in the sscconfig.json file that is used to set the parameters for the TShock server.
 
